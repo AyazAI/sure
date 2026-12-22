@@ -17,7 +17,7 @@
             <%= render DS::Select.new(
                   form: f,
                   method: :entry_id,
-                  items: [ { value: @entry.id, label: entry_name_detailed(@entry), object: @entry.account } ],
+                  items: [ entry_select_item(@entry) ],
                   selected: @entry.id,
                   variant: :logo,
                   disabled: true,
@@ -44,7 +44,7 @@
             <%= render DS::Select.new(
                   form: f,
                   method: :entry_id,
-                  items: [ { value: @entry.id, label: entry_name_detailed(@entry), object: @entry.account } ],
+                  items: [ entry_select_item(@entry) ],
                   selected: @entry.id,
                   variant: :logo,
                   disabled: true,
